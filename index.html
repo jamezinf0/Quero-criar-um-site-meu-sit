@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FF Studio Pro</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0A0A0A;
+            color: #FFFFFF;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0A0A0A, #1a1a1a);
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #E60023;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            color: #E60023;
+            text-shadow: 0 0 10px rgba(230, 0, 35, 0.5);
+        }
+
+        .logo span {
+            color: #00FF7F;
+        }
+
+        .vip-btn {
+            background: linear-gradient(45deg, #E60023, #ff3355);
+            padding: 10px 25px;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+            box-shadow: 0 0 15px rgba(230, 0, 35, 0.4);
+            transition: 0.3s;
+        }
+
+        .vip-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(230, 0, 35, 0.7);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: radial-gradient(circle at center, #151515 0%, #0A0A0A 100%);
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #E60023, #00FF7F);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #ccc;
+            margin-bottom: 40px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            padding-bottom: 80px;
+        }
+
+        .tool-card {
+            background: #141414;
+            border: 1px solid #2a2a2a;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .tool-card:hover {
+            border-color: #00FF7F;
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(0, 255, 127, 0.15);
+        }
+
+        .tool-card .icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .tool-card h3 {
+            color: #E60023;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+        .tool-card p {
+            color: #999;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #222;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">FF <span>STUDIO</span> PRO</div>
+        <button class="vip-btn">👑 ÁREA VIP</button>
+    </header>
+
+    <section class="hero">
+        <h1>Crie Conteúdo de Free Fire em Minutos</h1>
+        <p>Tudo que você precisa em um só lugar — vídeos, imagens, vozes e muito mais!</p>
+    </section>
+
+    <div class="container">
+        <div class="tools-grid">
+            <div class="tool-card">
+                <div class="icon">🎬</div>
+                <h3>Criar Vídeo Automático</h3>
+                <p>IA monta seu vídeo sozinho com cortes e efeitos</p>
+            </div>
+
+            <div class="tool-card">
+                <div class="icon">✂️</div>
+                <h3>Editor de Vídeo</h3>
+                <p>Edite, corte e adicione efeitos em 4K</p>
+            </div>
+
+            <div class="tool-card">
+                <div class="icon">🖼️</div>
+                <h3>Gerador de Fotos</h3>
+                <p>Crie imagens incríveis para seus vídeos</p>
+            </div>
+
+            <div class="tool-card">
+                <div class="icon">📝</div>
+                <h3>Gerador de Títulos</h3>
+                <p>Títulos chamativos para seus vídeos</p>
+            </div>
+
+            <div class="tool-card">
+                <div class="icon">🎵</div>
+                <h3>Música de Fundo</h3>
+                <p>Biblioteca com músicas para seus vídeos</p>
+            </div>
+
+            <div class="tool-card">
+                <div class="icon">🎙️</div>
+                <h3>Narração IA</h3>
+                <p>Vozes naturais para narrar seus vídeos</p>
+            </div>
+
+            <div class="tool-card">
+                <div class="icon">🔍</div>
+                <h3>Pesquisar Vozes</h3>
+                <p>Encontre qualquer voz que você quiser</p>
+            </div>
+
+            <div class="tool-card">
+                <div class="icon">🧍</div>
+                <h3>Montador de Personagens</h3>
+                <p>Crie e monte seu personagem do FF</p>
+            </div>
+
+            <div class="tool-card">
+                <div class="icon">😜</div>
+                <h3>Figurinhas</h3>
+                <p>Gere figurinhas personalizadas</p>
+            </div>
+
+            <div class="tool-card">
+                <div class="icon">🖥️</div>
+                <h3>Papel de Parede</h3>
+                <p>Wallpapers em alta qualidade</p>
+            </div>
+
+            <div class="tool-card">
+                <div class="icon">🙏</div>
+                <h3>Narração de Oração</h3>
+                <p>Gere áudios de orações</p>
+            </div>
+
+            <div class="tool-card">
+                <div class="icon">✨</div>
+                <h3>Exportar 4K</h3>
+                <p>Seus projetos na melhor qualidade</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>FF Studio Pro © 2026 — Feito para criadores de conteúdo</p>
+    </footer>
+
+</body>
+</html>
